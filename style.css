@@ -177,7 +177,7 @@ nav ul li a:hover {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
-
+    gap:40px;
 }
 .project-card {
     background-color: #c1753c;
